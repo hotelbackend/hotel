@@ -11,13 +11,12 @@ import java.util.Set;
 
 @RestController
 @RequiredArgsConstructor
+@CrossOrigin(origins = "http://127.0.0.1:5500")
 public class AnimalController {
-
     private final String BASE_PATH = "/api/animal";
     private final String PATH_ID = "/api/animal/{animalId}";
     private final String GET_CLIENT_ANIMALS_PATH = "/api/animal/byClient/{clientId}";
     private final String GET_OTHER_CLIENT_ANIMALS_PATH = "/api/animal/clientOtherAnimals/{animalId}";
-
 
     private final AnimalService animalService;
 

@@ -30,8 +30,10 @@ public class Bootstrap implements CommandLineRunner {
     private void createDefaultData() {
         Client client= new Client();
         client.setEmail("ww@wp.pl");
-        client.setImie("Wiktoria");
-        client.setNazwisko("Wolska");
+        client.setFirstName("Wiktoria");
+        client.setLastName("Wolska");
+        client.setPhone("99212121");
+        client.setPassword("Password1");
         Client savedClient=clientRepository.save(client);
 
         Animal animal1=new Animal();
@@ -55,9 +57,11 @@ public class Bootstrap implements CommandLineRunner {
         clientRepository.save(savedClient);
 
         Client client2= new Client();
-        client2.setEmail("ww@wp.pl");
-        client2.setImie("Weronika");
-        client2.setNazwisko("Wolska");
+        client2.setEmail("ww2@wp.pl");
+        client2.setFirstName("Weronika");
+        client2.setLastName("Wolska");
+        client2.setPhone("9921212121");
+        client2.setPassword("Password");
         Client savedClient2=clientRepository.save(client2);
 
         Animal animal12=new Animal();
